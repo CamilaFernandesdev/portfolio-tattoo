@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estúdio de Tatuagem - Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Roboto:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header__inner">
+        <div class="logo">
+          <span class="logo__title">Tristero</span>
+          <span class="logo__subtitle">Tattoo Studio</span>
+        </div>
+
+        <nav class="nav" aria-label="Principal">
+          <button class="nav__toggle" type="button" aria-label="Abrir menu">
+            <span></span>
+            <span></span>
+          </button>
+          <ul class="nav__list">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#galeria">Portfólio</a></li>
+            <li><a href="card.html">Cartão de visitas</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- HERO -->
+      <section id="home" class="hero">
+        <div class="hero__overlay"></div>
+        <div class="hero__content container">
+          <p class="hero__eyebrow">Estúdio de Tatuagem</p>
+          <h1 class="hero__title">TRISTERO</h1>
+          <p class="hero__subtitle">
+            Tatuagens autorais, traço preciso e total atenção aos detalhes. Cada
+            pele conta uma história — vamos desenhar a sua.
+          </p>
+          <div class="hero__actions">
+            <a href="#contato" class="btn btn--primary">Agendar sessão</a>
+            <a href="#galeria" class="btn btn--ghost">Ver portfólio</a>
+          </div>
+        </div>
+
+        <div class="hero__scroll-indicator">
+          <span></span>
+        </div>
+      </section>
+
+      <!-- PILARES -->
+      <section id="sobre" class="pillars">
+        <div class="container">
+          <div class="pillars__grid">
+            <article class="pillar">
+              <div class="pillar__icon">✶</div>
+              <h3 class="pillar__title">Artistry</h3>
+              <p class="pillar__text">
+                Criações exclusivas, feitas à mão, com foco em compor o desenho
+                perfeito para o seu corpo.
+              </p>
+              <button class="link-more" type="button" data-scroll="#galeria">
+                Ler mais
+              </button>
+            </article>
+
+            <article class="pillar">
+              <div class="pillar__icon">△</div>
+              <h3 class="pillar__title">Devotion</h3>
+              <p class="pillar__text">
+                Processo cuidadoso do início ao fim: briefing, estudo, aprovação
+                e execução com total segurança.
+              </p>
+              <button class="link-more" type="button" data-scroll="#processo">
+                Ler mais
+              </button>
+            </article>
+
+            <article class="pillar">
+              <div class="pillar__icon">◎</div>
+              <h3 class="pillar__title">Passion</h3>
+              <p class="pillar__text">
+                Amor pela tatuagem e respeito pela sua história, em um ambiente
+                acolhedor e inspirador.
+              </p>
+              <button class="link-more" type="button" data-scroll="#contato">
+                Ler mais
+              </button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SHOWCASE -->
+      <section id="galeria" class="showcase">
+        <div class="container">
+          <header class="section-header">
+            <p class="section-header__eyebrow">Confira o portfólio</p>
+            <h2 class="section-header__title">Art Showcase</h2>
+            <p class="section-header__subtitle">
+              Uma seleção de trabalhos recentes em estilos fineline, preto e
+              cinza, ornamental e autoral.
+            </p>
+          </header>
+
+          <div class="showcase__grid">
+            <figure class="showcase__item showcase__item--tall">
+              <img
+                src="assets/Show_Off_Your_Ink_With_Tristero_-_Tattoo_Template-dbcd960e-a4f2-4cf1-940d-89b2bf9dd275.png"
+                alt="Tatuagem nas costas em preto e cinza">
+            </figure>
+            <figure class="showcase__item">
+              <img
+                src="https://images.pexels.com/photos/1895172/pexels-photo-1895172.jpeg?auto=compress&cs=tinysrgb&w=800"
+                alt="Modelo com tatuagem no braço">
+            </figure>
+            <figure class="showcase__item">
+              <img
+                src="https://images.pexels.com/photos/4123896/pexels-photo-4123896.jpeg?auto=compress&cs=tinysrgb&w=800"
+                alt="Detalhe de tatuagem no ombro">
+            </figure>
+            <figure class="showcase__item showcase__item--wide">
+              <img
+                src="https://images.pexels.com/photos/4125512/pexels-photo-4125512.jpeg?auto=compress&cs=tinysrgb&w=800"
+                alt="Tatuador trabalhando em estúdio">
+            </figure>
+            <figure class="showcase__item">
+              <img
+                src="https://images.pexels.com/photos/3373746/pexels-photo-3373746.jpeg?auto=compress&cs=tinysrgb&w=800"
+                alt="Retrato preto e branco com tatuagens">
+            </figure>
+            <figure class="showcase__item">
+              <img
+                src="https://images.pexels.com/photos/3094230/pexels-photo-3094230.jpeg?auto=compress&cs=tinysrgb&w=800"
+                alt="Tatuagem geométrica no braço">
+            </figure>
+            <figure class="showcase__item showcase__item--tall">
+              <img
+                src="https://images.pexels.com/photos/4715186/pexels-photo-4715186.jpeg?auto=compress&cs=tinysrgb&w=800"
+                alt="Mulher com tatuagens nas costas">
+            </figure>
+            <figure class="showcase__item">
+              <img
+                src="https://images.pexels.com/photos/3069420/pexels-photo-3069420.jpeg?auto=compress&cs=tinysrgb&w=800"
+                alt="Detalhe de tatuagem na mão">
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROCESSO / INFO -->
+      <section id="processo" class="process">
+        <div class="container process__grid">
+          <div class="process__text">
+            <h2>Do rascunho à pele</h2>
+            <p>
+              Cada projeto começa com uma conversa: entender suas referências,
+              história e expectativas. A partir disso, desenvolvemos um desenho
+              exclusivo, feito sob medida para o seu corpo.
+            </p>
+            <p>
+              O estúdio segue protocolos rigorosos de biossegurança, utilizando
+              materiais descartáveis e esterilização adequada para que você se
+              sinta seguro em cada sessão.
+            </p>
+          </div>
+          <ul class="process__steps">
+            <li>
+              <span class="badge">01</span>
+              Briefing e referências
+            </li>
+            <li>
+              <span class="badge">02</span>
+              Criação e aprovação do desenho
+            </li>
+            <li>
+              <span class="badge">03</span>
+              Sessão de tatuagem
+            </li>
+            <li>
+              <span class="badge">04</span>
+              Cuidados pós-tattoo e acompanhamento
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- CONTATO -->
+      <section id="contato" class="contact">
+        <div class="container contact__grid">
+          <div>
+            <h2>Agende sua tattoo</h2>
+            <p>
+              O contato é feito de forma rápida e direta pelo WhatsApp ou
+              Instagram. Escolha a opção que preferir para falar sobre sua
+              ideia, orçamento e datas disponíveis.
+            </p>
+            <ul class="contact__info contact__info--big">
+              <li>
+                <a
+                  class="contact-pill contact-pill--whatsapp"
+                  href="https://wa.me/5500000000000"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  <span class="contact-pill__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                      <path
+                        d="M12 3.1a8.1 8.1 0 0 0-7.03 12.2L4 21l5.9-1a8.1 8.1 0 1 0 2.1-16.9Zm0 1.7a6.4 6.4 0 0 1 5.44 9.77 1 1 0 0 0-.11.73l.53 1.89-1.97-.53a1 1 0 0 0-.74.1A6.4 6.4 0 1 1 12 4.8Zm-3 2.8a.7.7 0 0 0-.66.38c-.35.7-.75 2.02.45 3.9 1.2 1.87 2.74 2.7 3.5 3.03a2.9 2.9 0 0 0 1.37.34c.54 0 1.02-.26 1.3-.68l.19-.31a.5.5 0 0 0-.12-.66l-1.1-.83a.7.7 0 0 0-.73-.07l-.5.25a.4.4 0 0 1-.4-.03 5 5 0 0 1-1.25-.96 4.5 4.5 0 0 1-.9-1.22.4.4 0 0 1 .03-.4l.35-.54a.7.7 0 0 0-.03-.77l-.77-1.1A.7.7 0 0 0 9 7.6Z"
+                      />
+                    </svg>
+                  </span>
+                  <span class="contact-pill__text">
+                    Falar no WhatsApp
+                  </span>
+                </a>
+              </li>
+              <li>
+                <a
+                  class="contact-pill contact-pill--instagram"
+                  href="https://instagram.com/seuuser"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  <span class="contact-pill__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                      <path
+                        d="M9 4h6a5 5 0 0 1 5 5v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V9a5 5 0 0 1 5-5Zm0 1.8A3.2 3.2 0 0 0 5.8 9v6A3.2 3.2 0 0 0 9 18.2h6a3.2 3.2 0 0 0 3.2-3.2V9A3.2 3.2 0 0 0 15 5.8H9Zm3 2.2a4 4 0 1 1 0 8 4 4 0 0 1 0-8Zm0 1.7a2.3 2.3 0 1 0 0 4.6 2.3 2.3 0 0 0 0-4.6Zm3.6-2.8a1 1 0 1 1 0 2.1 1 1 0 0 1 0-2.1Z"
+                      />
+                    </svg>
+                  </span>
+                  <span class="contact-pill__text">
+                    Instagram
+                  </span>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <p>© <span id="year"></span> Tristero Tattoo Studio. Todos os direitos reservados.</p>
+        <p class="footer__signature">
+          Feito com precisão, tinta e alma.
+        </p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
